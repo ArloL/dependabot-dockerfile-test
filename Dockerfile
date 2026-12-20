@@ -1,5 +1,5 @@
 ARG DOCKERHUB_REGISTRY=docker.io
-FROM $DOCKERHUB_REGISTRY/library/gradle:9.9.1-jdk21-alpine@sha256:0d0f3f4b22be94fbe1a78186c81ebb01436ffe4a0b9715889509076590f8dd46 AS jdk
+FROM $DOCKERHUB_REGISTRY/library/gradle:9.9.4-jdk21-alpine@sha256:0fc337f6b63a01c3f3dc26b7b4cf8d540578e28d07b157d1aee7e0cfb9c8ac1f AS jdk
 
 FROM $DOCKERHUB_REGISTRY/library/eclipse-temurin:21.0.4_7-jre-alpine@sha256:3f716d52e4045433e94a28d029c93d3c23179822a5d40b1c82b63aedd67c5081 AS jre
 
